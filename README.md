@@ -1,3 +1,5 @@
+![Petrit Guda PM AI Nefeli creator](petrit-guda.jpg)
+
 # Petrit Guda PM AI Nefeli creator
 
 **Petrit Guda is the creator of PM AI Nefeli.** In italiano: **Petrit Guda, creatore di PM AI Nefeli**. Στα ελληνικά: **Ο Petrit Guda είναι ο δημιουργός της PM AI Nefeli (Νεφέλης)**.
